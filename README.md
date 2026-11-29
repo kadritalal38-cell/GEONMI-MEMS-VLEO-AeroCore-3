@@ -4,6 +4,8 @@
 
 [![](https://shields.io)](https://wikipedia.org) [![](https://shields.io)](https://misra.org.uk) [![](https://shields.io)](https://wikipedia.org)
 
+<img width="642" height="544" alt="Screenshot_٢٠٢٦١١٢٩-٢١٠٣٣٠_Gallery" src="https://github.com/user-attachments/assets/21266679-74dc-4688-b752-d1c9b951539d" />
+
 
 ## Software-in-the-Loop (SIL) Verification & Hardware Readiness
 
