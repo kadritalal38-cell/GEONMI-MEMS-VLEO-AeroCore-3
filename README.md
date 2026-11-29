@@ -31,10 +31,11 @@ OVERALL: ALL PASS
 </pre>
 
 
-<img width="621" height="196" alt="Screenshot_٢٠٢٦١١٢٩-٢٠١٥٣٨_Gallery" src="https://github.com/user-attachments/assets/ee2fc10b-c60a-4081-85c9-44094fa795b7" />
+
 
 <img width="720" height="1246" alt="Screenshot_٢٠٢٦١١٢٩-٢٠١١٥٠_Gallery" src="https://github.com/user-attachments/assets/4ca73df6-b75e-4c61-8c30-90fe03800fc2" />
 
+<img width="662" height="446" alt="Screenshot_٢٠٢٦١١٢٩-٢٢٤٠٤٧_Gallery" src="https://github.com/user-attachments/assets/7c8a276f-8044-4fd3-8f2b-3ba4117260e8" />
 
 * **Adversarial & Out-of-Bounds Input Resilience (`1_NaN_Inf_OutOfBounds`):** Injected `NaN`, `±Infinity`, and out-of-range telemetry values. The system deterministically triggered `SafeMode` across all 5 fault steps (`safeMode=5`), immediately zeroed actuator commands (`maxCmd=0`), and executed within **4 µs** per cycle.
 
