@@ -31,9 +31,7 @@ OVERALL: ALL PASS
 </pre>
 
 
-
-
-<img width="720" height="1246" alt="Screenshot_٢٠٢٦١١٢٩-٢٠١١٥٠_Gallery" src="https://github.com/user-attachments/assets/4ca73df6-b75e-4c61-8c30-90fe03800fc2" />
+<img width="621" height="196" alt="Screenshot_٢٠٢٦١١٢٩-٢٠١٥٣٨_Gallery" src="https://github.com/user-attachments/assets/c84718d4-4eaa-4ac3-9a9a-1162749d80db" />
 
 <img width="662" height="446" alt="Screenshot_٢٠٢٦١١٢٩-٢٢٤٠٤٧_Gallery" src="https://github.com/user-attachments/assets/7c8a276f-8044-4fd3-8f2b-3ba4117260e8" />
 
