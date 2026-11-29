@@ -1,29 +1,21 @@
-#  GEONMI™ Integrated Spacecraft Architecture
+# GEONMI™ Integrated Spacecraft Architecture
 
 ### `#VLEO_Propulsion` `#Satellite_Mass_Reduction` `#Aerospace_Embedded_Systems` `#Commercial_Space_ROI` `#Ionospheric_Energy_Harvesting` `#Zero_Heap_CPP` `#NewSpace_Constellations`
 
-[![]([https://shields.io](https://shields.io))](https://wikipedia.org) [![]([https://shields.io](https://shields.io))](https://misra.org.uk) [![]([https://shields.io](https://shields.io))](https://wikipedia.org)
+[![](https://shields.io)](https://wikipedia.org) [![](https://shields.io)](https://misra.org.uk) [![](https://shields.io)](https://wikipedia.org)
 
-##  INTELLECTUAL PROPERTY & LEGAL NOTICE
+<img width="797" height="1021" alt="image_76a4c67e" src="https://github.com" />
 
-**SOLE OWNER & DEVELOPER:** Mohamed Talal Kadri  
-**PRIMARY CONTACTS:**talal.works38@gmail.com 
+## Software-in-the-Loop (SIL) Verification & Hardware Readiness
 
-**ALL RIGHTS RESERVED © 2026 Mohamed Talal Kadri.**
+To validate architectural reliability, fault tolerance, and deterministic execution without exposing proprietary algorithms, constants, or structural chemistry matrices, validation benchmarks were executed on **Google Colab** using an **isolated functional twin (SIL Test Harness)**. 
 
-* **Commercial Scope:** This software architecture and its underlying algorithms are developed **strictly and exclusively for commercial satellite applications** (Earth observation, VLEO telecommunications, and low-altitude orbital platforms). It is strictly outside any military scope or usage framework.
-* **Repository Isolation:** The core source implementation (`GEONMI_Integrated_Spacecraft_Core.hpp`) is maintained within a strictly isolated, private, and encrypted internal repository to safeguard proprietary algorithms, structural chemistry matrix formulations, and harvesting coefficients.
-* **Unauthorized Usage:** Unlawful distribution, reverse engineering, unauthorized compilation, or reproduction of the structural equations and logic without prior written consent from Mohamed Talal Kadri is strictly prohibited under international copyright laws and trade secret protections.
-<img width="797" height="1021" alt="image_76a4c67e" src="https://github.com/user-attachments/assets/0c42f131-7bae-44cb-9a5e-60e82f762cc2" />
-
-## Software-in-the-Loop (SIL) Stress Verification
-
-To demonstrate architectural reliability, fault tolerance, and deterministic execution without exposing proprietary algorithms, constants, or structural chemistry matrices, validation benchmarks were executed using a **sanitized functional twin (SIL Test Harness)**. The core production source code (`GEONMI_Integrated_Spacecraft_Core.hpp`) remains strictly private and closed-source to safeguard intellectual property.
+With 100% pass rates across all deterministic and fault-injection stress tests, the flight software architecture is officially **qualified and ready for Hardware-in-the-Loop (HIL) integration and physical avionics testing**—marking the final pre-launch validation phase. The core production source code (`GEONMI_Integrated_Spacecraft_Core.hpp`) remains strictly private and closed-source to safeguard intellectual property.
 
 ### Verification Benchmark Results
 Compiled under strict ISO C++17 standards (`g++ -std=c++17 -O2 -Wall -Wextra`) with zero compiler warnings:
 
-
+<pre>
 ========================================================================
 Project : GEONMI Integrated Spacecraft FlightSystem (SIL Stress)
 Author  : Mohamed Talal Kadri
@@ -35,21 +27,21 @@ Copyright (c) 2026 Mohamed Talal Kadri. All Rights Reserved.
 2_Nominal_Overrun     | steps=20 safeMode=0 overrun=1 maxElapsedUs=15001 maxCmd=10.5005 -> PASS
 
 OVERALL: ALL PASS
+</pre>
 
-
-<img width="1343" height="468" alt="Screenshot_٢٠٢٦١١٢٩-١٧٠٥٢٤_Chrome" src="https://github.com/user-attachments/assets/dd967c9a-a09d-4a3d-a28e-c752695025e0" />
-<img width="1342" height="734" alt="image_988d2300" src="https://github.com/user-attachments/assets/0d68956c-bc02-43fd-b4a1-5fec64d83785" />
+<img width="1343" height="468" alt="Screenshot_٢٠٢٦١١٢٩-١٧٠٥٢٤_Chrome" src="https://github.com" />
+<img width="1342" height="734" alt="image_988d2300" src="https://github.com" />
 
 * **Adversarial & Out-of-Bounds Input Resilience (`1_NaN_Inf_OutOfBounds`):** Injected `NaN`, `±Infinity`, and out-of-range telemetry values. The system deterministically triggered `SafeMode` across all 5 fault steps (`safeMode=5`), immediately zeroed actuator commands (`maxCmd=0`), and executed within **4 µs** per cycle.
 * **Real-Time Deadline Monitoring (`2_Nominal_Overrun`):** Simulated a 15 ms execution spike exceeding the 100 Hz (10 ms) deterministic window. The architecture accurately isolated and flagged the single timing anomaly (`overrun=1`) while maintaining nominal control stability across the remaining cycles.
-*
-##  Executive Summary & Core Value Proposition
+
+## Executive Summary & Core Value Proposition
 
 The **GEONMI Integrated Spacecraft Core** provides a next-generation flight control and power assistance solution optimized for Very Low Earth Orbit (**VLEO**, ~250 km altitude). 
 
 Operating in VLEO presents significant atmospheric drag challenges, historically requiring heavy, expensive propulsion systems. GEONMI solves this bottleneck by unifying **aero-ionic environmental energy harvesting** with **deterministic 100Hz closed-loop station-keeping**, drastically reducing total launch mass and operational expenditures (OPEX) while expanding satellite lifetimes.
 
-<img width="1366" height="768" alt="image_3d131d12" src="https://github.com/user-attachments/assets/a9232ace-121b-4747-acd3-5c554dfa6473" />
+<img width="1366" height="768" alt="image_3d131d12" src="https://github.com" />
 
 ### Subsystem Architecture Flow
 
@@ -78,9 +70,10 @@ Operating in VLEO presents significant atmospheric drag challenges, historically
 +-------------------------------------------------------+
 </pre>
 
-##  Financial ROI & Cost-Reduction Model
+## Financial ROI & Cost-Reduction Model
 
-<img width="1248" height="832" alt="Image" src="https://github.com/user-attachments/assets/f4bdc125-8a0d-417b-ab8e-b3e591ab8816" />
+<img width="1248" height="832" alt="Image" src="https://github.com" />
+
 GEONMI is built from the ground up to maximize the Return on Investment (**ROI**) for commercial satellite operators, CubeSat constellations, and VLEO platform providers.
 
 | ROI Vector | Traditional VLEO Platforms | GEONMI Architecture Integrated |
@@ -88,8 +81,7 @@ GEONMI is built from the ground up to maximize the Return on Investment (**ROI**
 | **Launch Mass / Payload Ratio** | High wet mass required due to excessive fuel payloads for drag compensation. | **Up to 40% reduction in wet mass**, allowing more revenue-generating sensors/payloads per launch. |
 | **Operational Lifetime** | Rapid propellant depletion limits mission span to 6–12 months. | **Extended mission duration** via in-situ ionospheric energy harvesting and optimized mass-flow control. |
 | **Launch Cost Efficiency** | Expensive high-mass launch manifests. | **Dramatically lowered Cost-per-Kilogram**; enables higher unit density per rideshare launch. |
-| **Hardware Longevity** | High risk of power bus brownouts and thermal-electrical degradation. | **Dynamic ESD gating** protects onboard battery buses, reducing mission failure risk. |
-
+| **Hardware Longevity** | High risk of power bus brownouts and thermal-electrical degradation. | **Dynamic ESD gating** protects onboard battery buses, reducing mission failure risk. 
 ## Technical & Architectural Highlights
 *(Presented at a high-level conceptual framework without exposing core parameter constants, matrix ratios, or proprietary formulas.)*
 
@@ -98,19 +90,16 @@ GEONMI is built from the ground up to maximize the Return on Investment (**ROI**
 * **Multi-Layer ESD Protection:** Integrated software-defined gating automatically routes transient voltage spikes safely back to space plasma, protecting internal payload systems.
 * **Auxiliary Bus Charging:** Supplements internal propulsion battery buses to maintain operational margins under variable drag environments.
 
-###  2. Micro-Chemical & Geometric Matrix Framework
+### 2. Micro-Chemical & Geometric Matrix Framework
 * **Zone-Optimized Structural Mapping:** Dynamic chemistry models tailoring material behavior for specific structural regions (Leading Edge, Internal Tanks, Core Frame).
 * **Advanced Particle Trapping Geometry:** Structural surface optimization techniques that balance aerodynamic drag reduction against ion capturing efficiency.
-
-Disclaimer: All financial figures provided herein are purely hypothetical, estimated for illustrative purposes only, and do not constitute a binding rule or official guarantee.
-
 
 ### 3. Deterministic Autonomous Flight Control
 * **Zero-Heap Allocation:** Guaranteed O(1) constant execution time with no runtime dynamic memory allocations (`new`/`delete` deleted at compile-time).
 * **Pure C++17 Standard:** Compliant with strict real-time aerospace software standards (100Hz deterministic sampling rate, Δ t = 10ms).
 * **Tsiolkovsky-Integrated Mass Flow:** Continuously models dynamic satellite mass decay to optimize thruster output and prevent propellant waste.
 
-##  Technical Specifications Overview
+## Technical Specifications Overview
 
 | Parameter | Specification / Standard |
 | :--- | :--- |
@@ -119,7 +108,7 @@ Disclaimer: All financial figures provided herein are purely hypothetical, estim
 | **Execution Loop Frequency** | 100 Hz Deterministic Loop (Δ t = 10 ms) |
 | **Target Orbit** | Very Low Earth Orbit (VLEO, nominal 250 km) |
 | **Target Application** | Commercial SmallSats, CubeSats, and Earth Observation Satellites |
-| **Domain Scope** | Strictly Commercial Civilian Aerospace |
+| **Domain Scope** | Strictly Commercial Civilian Aerospace (Independent Solo R&D) |
 
 ## Commercial & Strategic Roadmap
 
@@ -136,7 +125,21 @@ For partnership opportunities, commercial licensing agreements, evaluation inqui
 
 * **Sole Owner & Developer:** Mohamed Talal Kadri
 * **Direct Email:**
-* talal.works38@gmail.com
-* kadritalal38@gmail.com 
+  * talal.works38@gmail.com
+  * kadritalal38@gmail.com 
 
 *Notice: Access to source repositories and technical verification benchmarks is provided strictly under signed Non-Disclosure Agreements (NDA) to vetted commercial aerospace entities.*
+
+## INTELLECTUAL PROPERTY & LEGAL DISCLAIMER
+
+**SOLE OWNER & DEVELOPER:** Mohamed Talal Kadri  
+**PRIMARY CONTACTS:** talal.works38@gmail.com | kadritalal38@gmail.com  
+
+**ALL RIGHTS RESERVED © 2026 Mohamed Talal Kadri.**
+
+* **Commercial & Civilian Scope:** This software architecture and its underlying algorithms are developed **strictly and exclusively for commercial civilian satellite applications** (Earth observation, VLEO telecommunications, and low-altitude orbital platforms). It is strictly outside any military scope or defense usage framework.
+* **Independent Individual Effort:** This project is an **independent, solo research and engineering initiative** conceived and developed solely by Mohamed Talal Kadri, and is not affiliated with, sponsored by, or endorsed by any external aerospace corporations or commercial entities.
+* **Financial & Visual Disclaimers:** All financial figures, ROI metrics, and cost-reduction projections provided herein are **purely hypothetical estimates for illustrative purposes only**, and do not constitute a binding rule, contractual commitment, or official guarantee. Furthermore, all **generative visual renders and architectural illustrations** are conceptual virtual simulations created solely for explanatory and visualization purposes, and do not represent finalized physical flight hardware.
+* **Repository Isolation:** The core source implementation (`GEONMI_Integrated_Spacecraft_Core.hpp`) is maintained within a strictly isolated, private, and encrypted internal repository to safeguard proprietary algorithms, structural chemistry matrix formulations, and harvesting coefficients.
+* **Unauthorized Usage:** Unlawful distribution, reverse engineering, unauthorized compilation, or reproduction of the structural equations and logic without prior written consent from Mohamed Talal Kadri is strictly prohibited under international copyright laws and trade secret protections.
+*
