@@ -122,18 +122,7 @@ GEONMI is built from the ground up to maximize the Return on Investment (**ROI**
 * **Phase 2 (Orbital Vectoring):** Refine deterministic edge-case handling for transient magnetorquer cross-coupling anomalies.
 * **Phase 3 (Constellation Integration):** Standardize static matrix frameworks for multi-agent VLEO platform coordination.
 
-## Commercial Inquiries & Licensing
 
-To view the real-time Hardware-in-the-Loop (HIL) simulation engine and the dynamics of this architecture in GNSS-denied environments, visit:  
-🔗 **[GEONMI MEMS VLEO Engine 2 Simulation](https://github.com)**
-
-For partnership opportunities, commercial licensing agreements, evaluation inquiries, or technical briefings:
-
-* **Sole Owner & Developer:** Mohamed Talal Kadri
-* **Direct Email:**
-  
-
-*Notice: Access to source repositories and technical verification benchmarks is provided strictly under signed Non-Disclosure Agreements (NDA) to vetted commercial aerospace entities.*
 
 ## INTELLECTUAL PROPERTY & LEGAL DISCLAIMER
 
