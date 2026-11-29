@@ -4,7 +4,6 @@
 
 [![](https://shields.io)](https://wikipedia.org) [![](https://shields.io)](https://misra.org.uk) [![](https://shields.io)](https://wikipedia.org)
 
-<img width="797" height="1021" alt="image_76a4c67e" src="https://github.com" />
 
 ## Software-in-the-Loop (SIL) Verification & Hardware Readiness
 
@@ -36,10 +35,11 @@ OVERALL: ALL PASS
 
 
 * **Adversarial & Out-of-Bounds Input Resilience (`1_NaN_Inf_OutOfBounds`):** Injected `NaN`, `±Infinity`, and out-of-range telemetry values. The system deterministically triggered `SafeMode` across all 5 fault steps (`safeMode=5`), immediately zeroed actuator commands (`maxCmd=0`), and executed within **4 µs** per cycle.
-*
-<img width="1342" height="734" alt="image_988d2300" src="https://github.com/user-attachments/assets/265367cd-099a-4869-b9b4-4330b7d8da63" />
+
 
 * **Real-Time Deadline Monitoring (`2_Nominal_Overrun`):** Simulated a 15 ms execution spike exceeding the 100 Hz (10 ms) deterministic window. The architecture accurately isolated and flagged the single timing anomaly (`overrun=1`) while maintaining nominal control stability across the remaining cycles.
+
+<img width="1342" height="734" alt="image_988d2300" src="https://github.com/user-attachments/assets/70e197c7-c8ad-49bd-a26f-d5a1019185f5" />
 
 ## Executive Summary & Core Value Proposition
 
