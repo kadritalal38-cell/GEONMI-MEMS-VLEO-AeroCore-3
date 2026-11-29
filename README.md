@@ -23,7 +23,7 @@ To demonstrate architectural reliability, fault tolerance, and deterministic exe
 ### Verification Benchmark Results
 Compiled under strict ISO C++17 standards (`g++ -std=c++17 -O2 -Wall -Wextra`) with zero compiler warnings:
 
-```text
+
 ========================================================================
 Project : GEONMI Integrated Spacecraft FlightSystem (SIL Stress)
 Author  : Mohamed Talal Kadri
@@ -35,9 +35,10 @@ Copyright (c) 2026 Mohamed Talal Kadri. All Rights Reserved.
 2_Nominal_Overrun     | steps=20 safeMode=0 overrun=1 maxElapsedUs=15001 maxCmd=10.5005 -> PASS
 
 OVERALL: ALL PASS
-```
-<img width="1342" height="734" alt="image_988d2300" src="https://github.com/user-attachments/assets/96f6604c-d0b6-4d7c-b066-c8881bde2600" />
-<img width="1343" height="468" alt="Screenshot_٢٠٢٦١١٢٩-١٧٠٥٢٤_Chrome" src="https://github.com/user-attachments/assets/3934478b-e95d-4532-987d-555921b2ecb5" />
+
+
+<img width="1343" height="468" alt="Screenshot_٢٠٢٦١١٢٩-١٧٠٥٢٤_Chrome" src="https://github.com/user-attachments/assets/dd967c9a-a09d-4a3d-a28e-c752695025e0" />
+<img width="1342" height="734" alt="image_988d2300" src="https://github.com/user-attachments/assets/0d68956c-bc02-43fd-b4a1-5fec64d83785" />
 
 * **Adversarial & Out-of-Bounds Input Resilience (`1_NaN_Inf_OutOfBounds`):** Injected `NaN`, `±Infinity`, and out-of-range telemetry values. The system deterministically triggered `SafeMode` across all 5 fault steps (`safeMode=5`), immediately zeroed actuator commands (`maxCmd=0`), and executed within **4 µs** per cycle.
 * **Real-Time Deadline Monitoring (`2_Nominal_Overrun`):** Simulated a 15 ms execution spike exceeding the 100 Hz (10 ms) deterministic window. The architecture accurately isolated and flagged the single timing anomaly (`overrun=1`) while maintaining nominal control stability across the remaining cycles.
