@@ -16,6 +16,32 @@
 * **Unauthorized Usage:** Unlawful distribution, reverse engineering, unauthorized compilation, or reproduction of the structural equations and logic without prior written consent from Mohamed Talal Kadri is strictly prohibited under international copyright laws and trade secret protections.
 <img width="797" height="1021" alt="image_76a4c67e" src="https://github.com/user-attachments/assets/0c42f131-7bae-44cb-9a5e-60e82f762cc2" />
 
+## Software-in-the-Loop (SIL) Stress Verification
+
+To demonstrate architectural reliability, fault tolerance, and deterministic execution without exposing proprietary algorithms, constants, or structural chemistry matrices, validation benchmarks were executed using a **sanitized functional twin (SIL Test Harness)**. The core production source code (`GEONMI_Integrated_Spacecraft_Core.hpp`) remains strictly private and closed-source to safeguard intellectual property.
+
+### Verification Benchmark Results
+Compiled under strict ISO C++17 standards (`g++ -std=c++17 -O2 -Wall -Wextra`) with zero compiler warnings:
+
+```text
+========================================================================
+Project : GEONMI Integrated Spacecraft FlightSystem (SIL Stress)
+Author  : Mohamed Talal Kadri
+Copyright (c) 2026 Mohamed Talal Kadri. All Rights Reserved.
+========================================================================
+
+--- RESULTS ---
+1_NaN_Inf_OutOfBounds | steps=5 safeMode=5 overrun=0 maxElapsedUs=4 maxCmd=0 -> PASS
+2_Nominal_Overrun     | steps=20 safeMode=0 overrun=1 maxElapsedUs=15001 maxCmd=10.5005 -> PASS
+
+OVERALL: ALL PASS
+```
+<img width="1342" height="734" alt="image_988d2300" src="https://github.com/user-attachments/assets/96f6604c-d0b6-4d7c-b066-c8881bde2600" />
+<img width="1343" height="468" alt="Screenshot_٢٠٢٦١١٢٩-١٧٠٥٢٤_Chrome" src="https://github.com/user-attachments/assets/3934478b-e95d-4532-987d-555921b2ecb5" />
+
+* **Adversarial & Out-of-Bounds Input Resilience (`1_NaN_Inf_OutOfBounds`):** Injected `NaN`, `±Infinity`, and out-of-range telemetry values. The system deterministically triggered `SafeMode` across all 5 fault steps (`safeMode=5`), immediately zeroed actuator commands (`maxCmd=0`), and executed within **4 µs** per cycle.
+* **Real-Time Deadline Monitoring (`2_Nominal_Overrun`):** Simulated a 15 ms execution spike exceeding the 100 Hz (10 ms) deterministic window. The architecture accurately isolated and flagged the single timing anomaly (`overrun=1`) while maintaining nominal control stability across the remaining cycles.
+*
 ##  Executive Summary & Core Value Proposition
 
 The **GEONMI Integrated Spacecraft Core** provides a next-generation flight control and power assistance solution optimized for Very Low Earth Orbit (**VLEO**, ~250 km altitude). 
@@ -110,6 +136,6 @@ For partnership opportunities, commercial licensing agreements, evaluation inqui
 * **Sole Owner & Developer:** Mohamed Talal Kadri
 * **Direct Email:**
 * talal.works38@gmail.com
-* [kadritalal84@gmail.com](mailto:kadritalal84@gmail.com)
+* kadritalal38@gmail.com 
 
 *Notice: Access to source repositories and technical verification benchmarks is provided strictly under signed Non-Disclosure Agreements (NDA) to vetted commercial aerospace entities.*
