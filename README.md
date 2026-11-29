@@ -29,9 +29,9 @@ Copyright (c) 2026 Mohamed Talal Kadri. All Rights Reserved.
 OVERALL: ALL PASS
 </pre>
 
-<img width="1343" height="468" alt="Screenshot_٢٠٢٦١١٢٩-١٧٠٥٢٤_Chrome" src="https://github.com" />
-<img width="1342" height="734" alt="image_988d2300" src="https://github.com" />
 
+<img width="1343" height="468" alt="Screenshot_٢٠٢٦١١٢٩-١٧٠٥٢٤_Chrome" src="https://github.com/user-attachments/assets/3446685c-5d72-46a5-9b33-59bde7cddc8a" />
+<img width="1342" height="734" alt="image_988d2300" src="https://github.com/user-attachments/assets/8c769380-2c8c-42ec-9224-8a03c5248aac" />
 * **Adversarial & Out-of-Bounds Input Resilience (`1_NaN_Inf_OutOfBounds`):** Injected `NaN`, `±Infinity`, and out-of-range telemetry values. The system deterministically triggered `SafeMode` across all 5 fault steps (`safeMode=5`), immediately zeroed actuator commands (`maxCmd=0`), and executed within **4 µs** per cycle.
 * **Real-Time Deadline Monitoring (`2_Nominal_Overrun`):** Simulated a 15 ms execution spike exceeding the 100 Hz (10 ms) deterministic window. The architecture accurately isolated and flagged the single timing anomaly (`overrun=1`) while maintaining nominal control stability across the remaining cycles.
 
