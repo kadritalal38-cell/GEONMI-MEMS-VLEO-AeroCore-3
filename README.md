@@ -73,7 +73,9 @@ To validate both **functional flight safety** and **space-grade embedded hardwar
 ====================================================================================================
 ```
 
-*(📸 Insert Stage 2 ARM Cortex-M7 Cross-Compilation Output Screenshot Here)*
+*(📸 Insert Stage 2 ARM Cortex-M7 Cross-Compilation Output 
+
+<img width="1353" height="522" alt="Screenshot_٢٠٢٦١١٣٠-٢٠٢١٢٣_Chrome" src="https://github.com/user-attachments/assets/ce6bb5d3-796b-4c45-b121-5379812a1a7a" />
 
 > **Engineering Conclusion:** Achieving a **180-byte compiled core object footprint** with **zero dynamic memory allocation (`Zero-Heap`)** confirms that `AeroCore-3` is ready for direct Physical Hardware-in-the-Loop (HIL) deployment on radiation-tolerant flight microcontrollers (e.g., STM32H7 / ARM Cortex-M7/R5).
 
