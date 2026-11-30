@@ -43,13 +43,13 @@ OVERALL: ALL PASS
 
 ---
 
-## 🛡️ Comprehensive SIL-to-HIL Readiness Verification (TRL-4/5)
+## Comprehensive SIL-to-HIL Readiness Verification (TRL-4/5)
 
 To validate both **functional flight safety** and **space-grade embedded hardware compatibility**, the **GEONMI-MEMS-VLEO-AeroCore-3** flight core underwent a two-stage verification pipeline:
 1. **Stage 1 — Software-in-the-Loop (SIL) Deterministic Stress Test:** Evaluates fault containment (`NaN`/`Inf`/Out-of-Bounds clamping) and strict 100 Hz deadline monitoring (`10,000 µs` cycle window) *(Detailed terminal logs & latency charts shown in the section above)*.
 2. **Stage 2 — Target Flight Hardware Cross-Compilation (ARM Cortex-M7):** Verifies pure bare-metal execution (`-ffreestanding -fno-exceptions -fno-rtti -Werror`) without OS dependencies and measures exact static memory footprint (`Zero-Heap`).
 
-### 📊 Verification Summary Matrix
+### Verification Summary Matrix
 
 | Verification Stage | Target Architecture | Execution Environment | Key Metrics Verified | Final Status |
 | :--- | :--- | :--- | :--- | :--- |
@@ -58,7 +58,7 @@ To validate both **functional flight safety** and **space-grade embedded hardwar
 
 ---
 
-### ⚙️ Stage 2: ARM Cortex-M7 Bare-Metal Target Output
+### Stage 2: ARM Cortex-M7 Bare-Metal Target Output
 
 ```text
 ====================================================================================================
@@ -115,8 +115,6 @@ Operating in VLEO presents significant atmospheric drag challenges, historically
 </pre>
 
 ## Financial ROI & Cost-Reduction Model
-
-<img width="1248" height="832" alt="Image" src="https://github.com" />
 
 GEONMI is built from the ground up to maximize the Return on Investment (**ROI**) for commercial satellite operators, CubeSat constellations, and VLEO platform providers.
 
