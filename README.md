@@ -1,8 +1,17 @@
 # GEONMI™ Integrated Spacecraft Architecture
 
-### `#VLEO_Propulsion` `#Satellite_Mass_Reduction` `#Aerospace_Embedded_Systems` `#Commercial_Space_ROI` `#Ionospheric_Energy_Harvesting` `#Zero_Heap_CPP` `#NewSpace_Constellations`
 
-[![](https://shields.io)](https://wikipedia.org) [![](https://shields.io)](https://misra.org.uk) [![](https://shields.io)](https://wikipedia.org)
+<div align="center">
+
+![Domain](https://shields.io)
+![Language](https://shields.io)
+![Target MCU](https://shields.io)
+![Memory](https://shields.io)
+![Readiness](https://shields.io)
+![Scope](https://shields.io)
+
+</div>
+
 
 <img width="642" height="544" alt="Screenshot_٢٠٢٦١١٢٩-٢١٠٣٣٠_Gallery" src="https://github.com/user-attachments/assets/21266679-74dc-4688-b752-d1c9b951539d" />
 
