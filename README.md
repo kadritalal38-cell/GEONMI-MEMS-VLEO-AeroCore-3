@@ -45,6 +45,7 @@ OVERALL: ALL PASS
 <img width="621" height="196" alt="Screenshot_٢٠٢٦١١٢٩-٢٠١٥٣٨_Gallery" src="https://github.com/user-attachments/assets/c84718d4-4eaa-4ac3-9a9a-1162749d80db" />
 
 
+
 * **Adversarial & Out-of-Bounds Input Resilience (`1_NaN_Inf_OutOfBounds`):** Injected `NaN`, `±Infinity`, and out-of-range telemetry values. The system deterministically triggered `SafeMode` across all 5 fault steps (`safeMode=5`), immediately zeroed actuator commands (`maxCmd=0`), and executed within **4 µs** per cycle.
 
 
@@ -87,7 +88,7 @@ To validate both **functional flight safety** and **space-grade embedded hardwar
 ====================================================================================================
 ```
 
-*(📸 Insert Stage 2 ARM Cortex-M7 Cross-Compilation Output 
+* Insert Stage 2 ARM Cortex-M7 Cross-Compilation Output 
 
 
 
@@ -98,6 +99,7 @@ To validate both **functional flight safety** and **space-grade embedded hardwar
 ### Extended Concurrency & Hardware-Edge Verification (SIL Harness)
 
 <img width="1333" height="527" alt="Screenshot_٢٠٢٦١٢٠٥-١٧٠٦٥٩_Chrome" src="https://github.com/user-attachments/assets/2ff617e4-bb13-4f58-8fcc-4dddc0e73210" />
+
 
 To further validate multi-threaded telemetry safety and long-duration flight reliability, an isolated verification harness (`sil_verification_harness.cpp`)—which interfaces strictly with the functional twin without exposing the private core implementation—was compiled and executed under POSIX threads (`g++ -std=c++17 -O2 -Wall -Wextra -pthread`):
 
@@ -127,13 +129,16 @@ Verified & Owned by: Mohamed Talal Kadri (c) 2026
 
 > **Engineering Conclusion:** Achieving a **180-byte compiled core object footprint** with **zero dynamic memory allocation (`Zero-Heap`)** confirms that `AeroCore-3` is ready for direct Physical Hardware-in-the-Loop (HIL) deployment on radiation-tolerant flight microcontrollers (e.g., STM32H7 / ARM Cortex-M7/R5).
 
+
 ## Executive Summary & Core Value Proposition
 
 The **GEONMI Integrated Spacecraft Core** provides a next-generation flight control and power assistance solution optimized for Very Low Earth Orbit (**VLEO**, ~250 km altitude). 
 
 Operating in VLEO presents significant atmospheric drag challenges, historically requiring heavy, expensive propulsion systems. GEONMI solves this bottleneck by unifying **aero-ionic environmental energy harvesting** with **deterministic 100Hz closed-loop station-keeping**, drastically reducing total launch mass and operational expenditures (OPEX) while expanding satellite lifetimes.
 
+
 <img width="1277" height="816" alt="image_351ace89" src="https://github.com/user-attachments/assets/77439675-e412-4331-8a23-d26e528425f0" />
+
 
 
 ### Subsystem Architecture Flow
