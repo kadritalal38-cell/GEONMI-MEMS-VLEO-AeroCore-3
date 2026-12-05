@@ -13,7 +13,9 @@
 </div>
 
 
+
 <img width="642" height="544" alt="Screenshot_٢٠٢٦١١٢٩-٢١٠٣٣٠_Gallery" src="https://github.com/user-attachments/assets/21266679-74dc-4688-b752-d1c9b951539d" />
+
 
 
 ## Software-in-the-Loop (SIL) Verification & Hardware Readiness
@@ -88,9 +90,14 @@ To validate both **functional flight safety** and **space-grade embedded hardwar
 *(📸 Insert Stage 2 ARM Cortex-M7 Cross-Compilation Output 
 
 
+
 <img width="1353" height="522" alt="Screenshot_٢٠٢٦١١٣٠-٢٠٢١٢٣_Chrome" src="https://github.com/user-attachments/assets/ce6bb5d3-796b-4c45-b121-5379812a1a7a" />
 
+
+
 ### Extended Concurrency & Hardware-Edge Verification (SIL Harness)
+
+<img width="1333" height="527" alt="Screenshot_٢٠٢٦١٢٠٥-١٧٠٦٥٩_Chrome" src="https://github.com/user-attachments/assets/2ff617e4-bb13-4f58-8fcc-4dddc0e73210" />
 
 To further validate multi-threaded telemetry safety and long-duration flight reliability, an isolated verification harness (`sil_verification_harness.cpp`)—which interfaces strictly with the functional twin without exposing the private core implementation—was compiled and executed under POSIX threads (`g++ -std=c++17 -O2 -Wall -Wextra -pthread`):
 
