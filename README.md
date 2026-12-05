@@ -96,6 +96,34 @@ Operating in VLEO presents significant atmospheric drag challenges, historically
 
 <img width="1277" height="816" alt="image_351ace89" src="https://github.com/user-attachments/assets/77439675-e412-4331-8a23-d26e528425f0" />
 
+### Extended Concurrency & Hardware-Edge Verification (SIL Harness)
+
+To further validate multi-threaded telemetry safety and long-duration flight reliability, an isolated verification harness (`sil_verification_harness.cpp`)—which interfaces strictly with the functional twin without exposing the private core implementation—was compiled and executed under POSIX threads (`g++ -std=c++17 -O2 -Wall -Wextra -pthread`):
+
+```text
+====================================================================
+  GEONMI SPACECRAFT FLIGHT SYSTEM - SIL VERIFICATION
+  Copyright (c) 2026 Mohamed Talal Kadri. All Rights Reserved.
+====================================================================
+
+[TEST 1] Nominal Invariants      | thrustMN=525.0000 safeMode=0 -> PASS
+[TEST 2] Timer Wrap-Around (0x0) | faultCode=3 -> PASS
+[TEST 3] Lock-Free Telemetry     | 5000 reads=5180 corruption=0 -> PASS
+[TEST 4] Fault & SafeMode Latch  | cmd=0.0000 faultCode=2 -> PASS
+
+--------------------------------------------------------------------
+OVERALL VERIFICATION RESULT: ALL PASS
+Verified & Owned by: Mohamed Talal Kadri (c) 2026
+====================================================================
+```
+
+- **Nominal Stability (`[TEST 1]`):** Confirmed steady-state propulsion equilibrium (`thrustMN=525.0000`) with zero fault triggers (`safeMode=0`).
+- **Timer Rollover Protection (`[TEST 2]`):** Simulated hardware clock counter wrap-around (`0x0`), verifying deterministic anomaly detection (`faultCode=3`) required for extended orbital missions.
+- **Lock-Free Telemetry Integrity (`[TEST 3]`):** Executed 5,000 concurrent read/write cycles (`5,180` telemetry reads) across parallel threads (`-pthread`) with **zero data corruption (`corruption=0`)**.
+- **Deterministic SafeMode Latch (`[TEST 4]`):** Verified immediate actuator command zeroing (`cmd=0.0000`) upon critical fault injection (`faultCode=2`) to prevent uncommanded thruster firing.
+-
+
+
 ### Subsystem Architecture Flow
 
 <pre>
