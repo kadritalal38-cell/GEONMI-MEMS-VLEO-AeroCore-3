@@ -90,22 +90,7 @@ To validate both **functional flight safety** and **space-grade embedded hardwar
 
 <img width="1353" height="522" alt="Screenshot_٢٠٢٦١١٣٠-٢٠٢١٢٣_Chrome" src="https://github.com/user-attachments/assets/ce6bb5d3-796b-4c45-b121-5379812a1a7a" />
 
-
-
-> **Engineering Conclusion:** Achieving a **180-byte compiled core object footprint** with **zero dynamic memory allocation (`Zero-Heap`)** confirms that `AeroCore-3` is ready for direct Physical Hardware-in-the-Loop (HIL) deployment on radiation-tolerant flight microcontrollers (e.g., STM32H7 / ARM Cortex-M7/R5).
-
-## Executive Summary & Core Value Proposition
-
-The **GEONMI Integrated Spacecraft Core** provides a next-generation flight control and power assistance solution optimized for Very Low Earth Orbit (**VLEO**, ~250 km altitude). 
-
-Operating in VLEO presents significant atmospheric drag challenges, historically requiring heavy, expensive propulsion systems. GEONMI solves this bottleneck by unifying **aero-ionic environmental energy harvesting** with **deterministic 100Hz closed-loop station-keeping**, drastically reducing total launch mass and operational expenditures (OPEX) while expanding satellite lifetimes.
-
-<img width="1277" height="816" alt="image_351ace89" src="https://github.com/user-attachments/assets/77439675-e412-4331-8a23-d26e528425f0" />
-
-
 ### Extended Concurrency & Hardware-Edge Verification (SIL Harness)
-
-<img width="1333" height="527" alt="Screenshot_٢٠٢٦١٢٠٥-١٧٠٦٥٩_Chrome" src="https://github.com/user-attachments/assets/812a9a9c-e90e-4c71-8df9-55d962e5a06b" />
 
 To further validate multi-threaded telemetry safety and long-duration flight reliability, an isolated verification harness (`sil_verification_harness.cpp`)—which interfaces strictly with the functional twin without exposing the private core implementation—was compiled and executed under POSIX threads (`g++ -std=c++17 -O2 -Wall -Wextra -pthread`):
 
@@ -130,7 +115,18 @@ Verified & Owned by: Mohamed Talal Kadri (c) 2026
 - **Timer Rollover Protection (`[TEST 2]`):** Simulated hardware clock counter wrap-around (`0x0`), verifying deterministic anomaly detection (`faultCode=3`) required for extended orbital missions.
 - **Lock-Free Telemetry Integrity (`[TEST 3]`):** Executed 5,000 concurrent read/write cycles (`5,180` telemetry reads) across parallel threads (`-pthread`) with **zero data corruption (`corruption=0`)**.
 - **Deterministic SafeMode Latch (`[TEST 4]`):** Verified immediate actuator command zeroing (`cmd=0.0000`) upon critical fault injection (`faultCode=2`) to prevent uncommanded thruster firing.
--
+
+
+
+> **Engineering Conclusion:** Achieving a **180-byte compiled core object footprint** with **zero dynamic memory allocation (`Zero-Heap`)** confirms that `AeroCore-3` is ready for direct Physical Hardware-in-the-Loop (HIL) deployment on radiation-tolerant flight microcontrollers (e.g., STM32H7 / ARM Cortex-M7/R5).
+
+## Executive Summary & Core Value Proposition
+
+The **GEONMI Integrated Spacecraft Core** provides a next-generation flight control and power assistance solution optimized for Very Low Earth Orbit (**VLEO**, ~250 km altitude). 
+
+Operating in VLEO presents significant atmospheric drag challenges, historically requiring heavy, expensive propulsion systems. GEONMI solves this bottleneck by unifying **aero-ionic environmental energy harvesting** with **deterministic 100Hz closed-loop station-keeping**, drastically reducing total launch mass and operational expenditures (OPEX) while expanding satellite lifetimes.
+
+<img width="1277" height="816" alt="image_351ace89" src="https://github.com/user-attachments/assets/77439675-e412-4331-8a23-d26e528425f0" />
 
 
 ### Subsystem Architecture Flow
